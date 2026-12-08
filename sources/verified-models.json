@@ -4269,5 +4269,883 @@
       "url": "https://developers.openai.com/api/docs/models"
     },
     "aliasOf": "gpt-6-astra-healthcare"
+  },
+  "qwen4-35b-a3b": {
+    "displayName": "Qwen4-35B-A3B",
+    "contextWindow": 1000000,
+    "maxOutput": 262144,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "high",
+      "xhigh"
+    ],
+    "thinkingOff": true,
+    "releaseDate": "2026-12-04",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://www.alibabacloud.com/help/zh/model-studio/qwen4-35b-a3b",
+      "provider": "alibaba"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://www.alibabacloud.com/help/zh/model-studio/qwen4-35b-a3b"
+    }
+  },
+  "qwen/qwen4-35b-a3b": {
+    "displayName": "Qwen4-35B-A3B",
+    "contextWindow": 1048576,
+    "maxOutput": 65536,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "high",
+      "xhigh"
+    ],
+    "thinkingOff": true,
+    "releaseDate": "2026-12-04",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
+    }
+  },
+  "qwen/qwen4-35b-a3b:tee": {
+    "displayName": "Qwen4-35B-A3B (TEE)",
+    "contextWindow": 1048576,
+    "maxOutput": 65536,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "high",
+      "xhigh"
+    ],
+    "thinkingOff": true,
+    "releaseDate": "2026-12-04",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all"
+    }
+  },
+  "minimax-m4": {
+    "displayName": "MiniMax M4",
+    "contextWindow": 1000000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": false,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-03",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://platform.minimax.io/docs/api-reference/text-anthropic-api",
+      "provider": "minimax"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://platform.minimax.io/docs/api-reference/text-anthropic-api"
+    }
+  },
+  "minimax/minimax-m4": {
+    "displayName": "MiniMax M4",
+    "contextWindow": 1000000,
+    "maxOutput": 524288,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": false,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": false,
+    "releaseDate": "2026-12-03",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/minimax/minimax-m4",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/minimax/minimax-m4"
+    }
+  },
+  "gemini-4-live": {
+    "displayName": "Gemini 4 Live",
+    "contextWindow": 131072,
+    "maxOutput": 65536,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": false,
+      "streaming": true,
+      "audioOutput": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output": [
+        "text",
+        "audio"
+      ]
+    },
+    "reasoningEfforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "releaseDate": "2026-12-02",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live",
+      "provider": "google"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live"
+    }
+  },
+  "google/gemini-4-live": {
+    "displayName": "Gemini 4 Live",
+    "contextWindow": 131072,
+    "maxOutput": 65536,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": false,
+      "streaming": true,
+      "audioOutput": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output": [
+        "text",
+        "audio"
+      ]
+    },
+    "reasoningEfforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "releaseDate": "2026-12-02",
+    "aliasOf": "gemini-4-live",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live",
+      "provider": "google"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live"
+    }
+  },
+  "gemini-4-live-translate": {
+    "displayName": "Gemini 4 Live Translate",
+    "contextWindow": 16384,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": true,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "streaming": true,
+      "audioOutput": true,
+      "webSearch": false
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "audio"
+      ],
+      "output": [
+        "audio",
+        "text"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-02",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
+      "provider": "google"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live-translate"
+    }
+  },
+  "google/gemini-4-live-translate": {
+    "displayName": "Gemini 4 Live Translate",
+    "contextWindow": 16384,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": true,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "streaming": true,
+      "audioOutput": true,
+      "webSearch": false
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "audio"
+      ],
+      "output": [
+        "audio",
+        "text"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-02",
+    "aliasOf": "gemini-4-live-translate",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
+      "provider": "google"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live-translate"
+    }
+  },
+  "flux-3.1-image": {
+    "displayName": "FLUX 3.1 Image",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "imageGeneration": true
+    },
+    "modelType": "image_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-03",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview",
+      "provider": "black-forest-labs"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
+    }
+  },
+  "black-forest-labs/flux-3-1-image": {
+    "displayName": "FLUX 3.1 Image",
+    "contextWindow": 46864,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "imageGeneration": true
+    },
+    "modelType": "image_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-03",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/black-forest-labs/flux-3-1-image",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/black-forest-labs/flux-3-1-image"
+    }
+  },
+  "happywan": {
+    "displayName": "HappyWan",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "videoGeneration": true
+    },
+    "modelType": "video_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-07",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/video-generate-edit-model",
+      "provider": "alibaba"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/video-generate-edit-model"
+    }
+  },
+  "alibaba/happywan": {
+    "displayName": "HappyWan",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "videoGeneration": true
+    },
+    "modelType": "video_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-07",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all"
+    }
+  },
+  "happywan-prime": {
+    "displayName": "HappyWan Prime",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "videoGeneration": true
+    },
+    "modelType": "video_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-07",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/video-generate-edit-model",
+      "provider": "alibaba"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/video-generate-edit-model"
+    }
+  },
+  "alibaba/happywan-prime": {
+    "displayName": "HappyWan Prime",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "videoGeneration": true
+    },
+    "modelType": "video_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-07",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/alibaba/happywan-prime",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/alibaba/happywan-prime"
+    }
+  },
+  "kling/kling-v4-image-generation": {
+    "displayName": "Kling V4 Image Generation",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "imageGeneration": true
+    },
+    "modelType": "image_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-05",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://help.aliyun.com/zh/model-studio/kling-v4-image-generation",
+      "provider": "alibaba"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://help.aliyun.com/zh/model-studio/kling-v4-image-generation"
+    }
+  },
+  "kling/kling-v4-long-image-generation": {
+    "displayName": "Kling V4 Long Image Generation",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "imageGeneration": true
+    },
+    "modelType": "image_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-05",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://help.aliyun.com/zh/model-studio/kling-v4-long-image-generation",
+      "provider": "alibaba"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://help.aliyun.com/zh/model-studio/kling-v4-long-image-generation"
+    }
+  },
+  "vidu/viduq4-preview_img2video": {
+    "displayName": "Vidu Q4 Preview Image to Video",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "videoGeneration": true
+    },
+    "modelType": "video_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-03",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://help.aliyun.com/zh/model-studio/viduq4-preview-img2video",
+      "provider": "alibaba"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://help.aliyun.com/zh/model-studio/viduq4-preview-img2video"
+    }
+  },
+  "vidu/viduq4-preview_reference2video": {
+    "displayName": "Vidu Q4 Preview Reference to Video",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "videoGeneration": true
+    },
+    "modelType": "video_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-03",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://help.aliyun.com/zh/model-studio/viduq4-preview-reference2video",
+      "provider": "alibaba"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://help.aliyun.com/zh/model-studio/viduq4-preview-reference2video"
+    }
+  },
+  "stealth/tinsel-alpha": {
+    "displayName": "Tinsel Alpha",
+    "contextWindow": 1048576,
+    "maxOutput": 943718,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "releaseDate": "2026-12-04",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha?view=api",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha?view=api"
+    }
+  },
+  "cohere/embed-english-v3.0": {
+    "displayName": "Cohere Embed English v3",
+    "contextWindow": 512,
+    "dimensions": 1024,
+    "multilingual": false,
+    "capabilities": {
+      "embedding": true,
+      "vision": false
+    },
+    "modelType": "embedding",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "embeddings"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-03",
+    "variantOf": "embed-english-v3.0",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/cohere/embed-english-v3.0",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/cohere/embed-english-v3.0"
+    }
+  },
+  "cohere/embed-multilingual-v3.0": {
+    "displayName": "Cohere Embed Multilingual v3",
+    "contextWindow": 512,
+    "dimensions": 1024,
+    "multilingual": true,
+    "capabilities": {
+      "embedding": true,
+      "vision": false
+    },
+    "modelType": "embedding",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "embeddings"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-03",
+    "variantOf": "embed-multilingual-v3.0",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/cohere/embed-multilingual-v3.0",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/cohere/embed-multilingual-v3.0"
+    }
+  },
+  "recraft/recraft-v2": {
+    "displayName": "Recraft V2",
+    "contextWindow": 65536,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "imageGeneration": true
+    },
+    "modelType": "image_generation",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "image"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-03",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/recraft/recraft-v2",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://openrouter.ai/recraft/recraft-v2"
+    }
+  },
+  "mistralai/mistral-multimodal-embed-1b": {
+    "displayName": "Mistral Clipstral",
+    "contextWindow": 0,
+    "dimensions": 1024,
+    "multilingual": true,
+    "capabilities": {
+      "embedding": true,
+      "vision": true,
+      "videoInput": true
+    },
+    "modelType": "embedding",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "embeddings"
+      ]
+    },
+    "reasoningEfforts": [],
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "provider": "mistral"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+    }
   }
 }

@@ -33,7 +33,9 @@ Kivio 发版流程会先固定模型库提交 SHA，再把同一份经过校验�
 
 ## 收录来源与批量维护
 
-当前 `2026-12-03.1` 快照收录 3,017 个可识别模型 ID。12 月 3 日新增 Amazon Ergo 1.0、StepFun Step 5、OpenRouter 版 GLM-5.4、inclusionAI Ling 3.2 Air、Recursive Flint 1.1、Perplexity Embed V2 Context、Tencent Hy-MT3 及 OpenAI Healthcare 配置等 29 条 ID，移除 32 条已到退役日期的旧模型 ID，并更新 GLM-5.4（切至 Z.ai 官方标准价，BeatAPI 保留独立渠道价）、Gemini 4 Carbon（12 月 1 日标准价生效）及 Hy4 Flash OpenRouter 渠道价，详见 [12 月 3 日更新记录](REFRESH-2026-12-03.md)。GPT 聊天模型的默认上下文按 [Codex 上下文规则](GPT-CONTEXT-2026-11-24.md) 维护。此前更新见 [11 月 24 日更新记录](REFRESH-2026-11-24.md)。ID 数量包含供应商限定 ID、日期快照及免费变体。
+当前 `2026-12-08.1` 快照收录 3,041 个模型 ID。本次新增 24 个模型和渠道 ID，包括 Qwen4-35B-A3B、MiniMax M4、Gemini 4 Live、FLUX 3.1 Image 和 HappyWan。渠道参数、报价和核验范围见 [12 月 8 日更新记录](REFRESH-2026-12-08.md)。
+
+上一版 `2026-12-03.1` 快照收录 3,017 个可识别模型 ID。12 月 3 日新增 Amazon Ergo 1.0、StepFun Step 5、OpenRouter 版 GLM-5.4、inclusionAI Ling 3.2 Air、Recursive Flint 1.1、Perplexity Embed V2 Context、Tencent Hy-MT3 及 OpenAI Healthcare 配置等 29 条 ID，移除 32 条已到退役日期的旧模型 ID，并更新 GLM-5.4（切至 Z.ai 官方标准价，BeatAPI 保留独立渠道价）、Gemini 4 Carbon（12 月 1 日标准价生效）及 Hy4 Flash OpenRouter 渠道价，详见 [12 月 3 日更新记录](REFRESH-2026-12-03.md)。GPT 聊天模型的默认上下文按 [Codex 上下文规则](GPT-CONTEXT-2026-11-24.md) 维护。此前更新见 [11 月 24 日更新记录](REFRESH-2026-11-24.md)。ID 数量包含供应商限定 ID、日期快照及免费变体。
 
 来源：
 
