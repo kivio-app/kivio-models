@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-08",
   "baseline": "Reference prices; OMP snapshot overrides for matched native and OpenRouter routes as requested on 2026-10-31. Other entries retain the existing verified rate cards and fixed CNY conversion. Unknown prices are omitted. Media, schedules, and cache writes remain separate metadata. Verified channel-specific rates apply to the stated routes; earlier prices retain their original sources.",
   "exchangeRate": {
     "date": "2026-10-16",
@@ -20336,6 +20336,261 @@
           }
         }
       ]
+    },
+    "qwen4-35b-a3b": {
+      "currency": "USD",
+      "source": "https://www.alibabacloud.com/help/zh/model-studio/qwen4-35b-a3b",
+      "region": "China (Beijing)",
+      "condition": "Model Studio Beijing standard rates. Maximum output is 256K in thinking mode and 128K in non-thinking mode.",
+      "pricing": {
+        "input": 0.057,
+        "output": 0.339,
+        "cachedInput": 0.003,
+        "cacheWrite": 0.071,
+        "cacheWriteLong": 0.113
+      }
+    },
+    "qwen/qwen4-35b-a3b": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter standard route; listed reference rates vary by upstream.",
+      "pricing": {
+        "input": 0.06,
+        "output": 0.36,
+        "cachedInput": 0.003
+      }
+    },
+    "qwen/qwen4-35b-a3b:tee": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter TEE route; listed reference rates.",
+      "pricing": {
+        "input": 0.039,
+        "output": 0.29,
+        "cachedInput": 0.002925
+      }
+    },
+    "minimax-m4": {
+      "currency": "USD",
+      "source": "https://platform.minimax.io/docs/pricing/overview",
+      "pricing": {
+        "input": 0.8,
+        "output": 3.1,
+        "cachedInput": 0.05
+      }
+    },
+    "minimax/minimax-m4": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/minimax/minimax-m4",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter route only.",
+      "pricing": {
+        "input": 0.8,
+        "output": 3.1,
+        "cachedInput": 0.05
+      }
+    },
+    "gemini-4-live": {
+      "currency": "USD",
+      "source": "https://aistudio.google.com/docs/models/gemini-4-live#pricing",
+      "condition": "Paid Live API rates. Image and video use the same input rates.",
+      "pricing": {
+        "input": 0.75,
+        "output": 4.5
+      },
+      "modalityPricing": {
+        "audio": {
+          "input": 3,
+          "output": 12
+        },
+        "image": {
+          "input": 1
+        },
+        "video": {
+          "input": 1
+        }
+      },
+      "unitPricing": {
+        "input_audio_cost_per_minute": 0.005,
+        "output_audio_cost_per_minute": 0.018,
+        "input_image_cost_per_minute": 0.002,
+        "input_video_cost_per_minute": 0.002
+      }
+    },
+    "gemini-4-live-translate": {
+      "currency": "USD",
+      "source": "https://aistudio.google.com/docs/models/gemini-4-live-translate#pricing",
+      "condition": "Paid Live API audio rates.",
+      "modalityPricing": {
+        "audio": {
+          "input": 3.5,
+          "output": 21
+        }
+      },
+      "unitPricing": {
+        "input_audio_cost_per_minute": 0.0053,
+        "output_audio_cost_per_minute": 0.0315
+      }
+    },
+    "flux-3.1-image": {
+      "currency": "USD",
+      "source": "https://bfl.ai/blog/flux-3-1/",
+      "condition": "Per 1 MP output image by mode. Input images are included.",
+      "unitPricing": {
+        "fast_1mp_cost_per_image": 0.015,
+        "quality_1mp_cost_per_image": 0.03
+      }
+    },
+    "black-forest-labs/flux-3-1-image": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/black-forest-labs/flux-3-1-image",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter route only. Per-image rates vary by mode and resolution. Input images are included.",
+      "unitPricing": {
+        "fast_1k_cost_per_image": 0.0075,
+        "quality_4k_cost_per_image": 0.14
+      }
+    },
+    "happywan": {
+      "currency": "USD",
+      "source": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/happywan",
+      "region": "China (Beijing)",
+      "condition": "USD per second of input or output video by output resolution.",
+      "unitPricing": {
+        "input_480p_cost_per_second": 0.041256,
+        "output_480p_cost_per_second": 0.041256,
+        "input_720p_cost_per_second": 0.082513,
+        "output_720p_cost_per_second": 0.082513,
+        "input_1080p_cost_per_second": 0.165025,
+        "output_1080p_cost_per_second": 0.165025
+      }
+    },
+    "alibaba/happywan": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter route only. Video is billed by resolution and duration. The catalog does not expose these rates."
+    },
+    "happywan-prime": {
+      "currency": "USD",
+      "source": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/happywan-prime",
+      "region": "China (Beijing)",
+      "condition": "USD per second of input or output video by output resolution.",
+      "unitPricing": {
+        "input_480p_cost_per_second": 0.03816,
+        "output_480p_cost_per_second": 0.0636,
+        "input_720p_cost_per_second": 0.076319,
+        "output_720p_cost_per_second": 0.127199,
+        "input_1080p_cost_per_second": 0.152639,
+        "output_1080p_cost_per_second": 0.254399
+      }
+    },
+    "alibaba/happywan-prime": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/alibaba/happywan-prime",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter route only. USD per second of input or output video by output resolution.",
+      "unitPricing": {
+        "input_480p_cost_per_second": 0.0408,
+        "output_480p_cost_per_second": 0.068,
+        "input_720p_cost_per_second": 0.084,
+        "output_720p_cost_per_second": 0.14,
+        "input_1080p_cost_per_second": 0.168,
+        "output_1080p_cost_per_second": 0.28
+      }
+    },
+    "kling/kling-v4-image-generation": {
+      "currency": "CNY",
+      "source": "https://help.aliyun.com/zh/model-studio/kling-v4-image-generation",
+      "region": "China (Beijing)",
+      "condition": "Model Studio bills each input and output in credits. The number of credits depends on the request.",
+      "unitPricing": {
+        "cost_per_credit": 0.025
+      }
+    },
+    "kling/kling-v4-long-image-generation": {
+      "currency": "CNY",
+      "source": "https://help.aliyun.com/zh/model-studio/kling-v4-long-image-generation",
+      "region": "China (Beijing)",
+      "condition": "Model Studio bills each input and output in credits. The number of credits depends on the request.",
+      "unitPricing": {
+        "cost_per_credit": 0.025
+      }
+    },
+    "vidu/viduq4-preview_img2video": {
+      "currency": "CNY",
+      "source": "https://help.aliyun.com/zh/model-studio/viduq4-preview-img2video",
+      "region": "China (Beijing)",
+      "condition": "Model Studio bills per second of generated video at the selected output resolution.",
+      "unitPricing": {
+        "output_540p_cost_per_second": 0.28125,
+        "output_720p_cost_per_second": 0.59375,
+        "output_1080p_cost_per_second": 0.75,
+        "output_2k_cost_per_second": 1.1875,
+        "output_4k_cost_per_second": 2.4375
+      }
+    },
+    "vidu/viduq4-preview_reference2video": {
+      "currency": "CNY",
+      "source": "https://help.aliyun.com/zh/model-studio/viduq4-preview-reference2video",
+      "region": "China (Beijing)",
+      "condition": "Model Studio bills per second of generated video at the selected output resolution.",
+      "unitPricing": {
+        "output_540p_cost_per_second": 0.28125,
+        "output_720p_cost_per_second": 0.59375,
+        "output_1080p_cost_per_second": 0.75,
+        "output_2k_cost_per_second": 1.1875,
+        "output_4k_cost_per_second": 2.4375
+      }
+    },
+    "stealth/tinsel-alpha": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/stealth/tinsel-alpha?view=api",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter Stealth free preview. Provider may retain prompts and completions under the Stealth Model Terms.",
+      "pricing": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "cohere/embed-english-v3.0": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/cohere/embed-english-v3.0",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter text embedding input.",
+      "pricing": {
+        "input": 0.1
+      }
+    },
+    "cohere/embed-multilingual-v3.0": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/cohere/embed-multilingual-v3.0",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter text embedding input.",
+      "pricing": {
+        "input": 0.1
+      }
+    },
+    "recraft/recraft-v2": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/recraft/recraft-v2",
+      "kind": "catalog",
+      "routeOnly": true,
+      "condition": "OpenRouter route only.",
+      "unitPricing": {
+        "output_cost_per_image": 0.022
+      }
     }
   }
 }
