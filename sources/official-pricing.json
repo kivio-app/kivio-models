@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-14",
   "baseline": "Reference prices; OMP snapshot overrides for matched native and OpenRouter routes as requested on 2026-10-31. Other entries retain the existing verified rate cards and fixed CNY conversion. Unknown prices are omitted. Media, schedules, and cache writes remain separate metadata. Verified channel-specific rates apply to the stated routes; earlier prices retain their original sources.",
   "exchangeRate": {
     "date": "2026-10-16",
@@ -20590,6 +20590,167 @@
       "condition": "OpenRouter route only.",
       "unitPricing": {
         "output_cost_per_image": 0.022
+      }
+    },
+    "gpt-6.3-astra": {
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "pricing": {
+        "input": 8,
+        "output": 40,
+        "cachedInput": 0.4
+      },
+      "condition": "30-minute cache writes cost $10 per million tokens, or $20 above 272000 input tokens.",
+      "tiers": [
+        {
+          "condition": "More than 272000 input tokens",
+          "pricing": {
+            "input": 16,
+            "output": 60,
+            "cachedInput": 0.8
+          }
+        }
+      ]
+    },
+    "openai/gpt-6.3-astra": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "kind": "catalog",
+      "routeOnly": true,
+      "pricing": {
+        "input": 8,
+        "output": 40,
+        "cachedInput": 0.4
+      },
+      "condition": "30-minute cache writes cost $10 per million tokens, or $20 above 272000 input tokens.",
+      "tiers": [
+        {
+          "condition": "More than 272000 input tokens",
+          "pricing": {
+            "input": 16,
+            "output": 60,
+            "cachedInput": 0.8
+          }
+        }
+      ]
+    },
+    "openai/gpt-6.3-astra:batch": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "kind": "catalog",
+      "routeOnly": true,
+      "pricing": {
+        "input": 4,
+        "output": 20,
+        "cachedInput": 0.2
+      },
+      "condition": "30-minute cache writes cost $5 per million tokens, or $10 above 272000 input tokens.",
+      "tiers": [
+        {
+          "condition": "More than 272000 input tokens",
+          "pricing": {
+            "input": 8,
+            "output": 30,
+            "cachedInput": 0.4
+          }
+        }
+      ]
+    },
+    "openai-codex/gpt-6.3-astra": {
+      "currency": "USD",
+      "source": "https://github.com/openai/codex/blob/8b7448bd1489ccff187abb4d59a35809f9fd020d/codex-rs/models-manager/models.json",
+      "condition": "Codex subscription. Usage depends on plan."
+    },
+    "gpt-6.3-astra-healthcare": {
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "pricing": {
+        "input": 8,
+        "output": 40,
+        "cachedInput": 0.4
+      },
+      "condition": "30-minute cache writes cost $10 per million tokens, or $20 above 272000 input tokens.",
+      "tiers": [
+        {
+          "condition": "More than 272000 input tokens",
+          "pricing": {
+            "input": 16,
+            "output": 60,
+            "cachedInput": 0.8
+          }
+        }
+      ]
+    },
+    "muse-ember-1.1": {
+      "currency": "USD",
+      "source": "https://dev.meta.ai/docs/pricing-rate-limits#muse-ember",
+      "pricing": {
+        "input": 0.07,
+        "output": 0.35,
+        "cachedInput": 0.002
+      }
+    },
+    "meta/muse-ember-1.1:free": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "kind": "catalog",
+      "routeOnly": true,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "gemini-nano-banana-3": {
+      "currency": "USD",
+      "source": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "modalityPricing": {
+        "image": {
+          "input": 1.5,
+          "output": 30
+        }
+      }
+    },
+    "flux-3.1-video": {
+      "currency": "USD",
+      "source": "https://bfl.ai/pricing?category=flux+3+video",
+      "unitPricing": {
+        "quality_text_image_hd_cost_per_second": 0.06,
+        "quality_text_image_fhd_cost_per_second": 0.11,
+        "quality_text_image_qhd_cost_per_second": 0.14,
+        "quality_text_image_uhd_cost_per_second": 0.205,
+        "quality_reference_hd_cost_per_second": 0.065,
+        "quality_reference_fhd_cost_per_second": 0.115,
+        "quality_reference_qhd_cost_per_second": 0.15,
+        "quality_reference_uhd_cost_per_second": 0.22,
+        "fast_text_image_hd_cost_per_second": 0.05,
+        "fast_text_image_fhd_cost_per_second": 0.1,
+        "fast_text_image_qhd_cost_per_second": 0.13,
+        "fast_text_image_uhd_cost_per_second": 0.195,
+        "fast_reference_hd_cost_per_second": 0.055,
+        "fast_reference_fhd_cost_per_second": 0.105,
+        "fast_reference_qhd_cost_per_second": 0.14,
+        "fast_reference_uhd_cost_per_second": 0.21
+      },
+      "condition": "50% off until 23 December 2026. Regular rates are twice the listed USD per second."
+    },
+    "google/gemini-nano-banana-3": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "kind": "catalog",
+      "routeOnly": true,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "modalityPricing": {
+        "image": {
+          "input": 1.5,
+          "output": 30
+        }
       }
     }
   }
