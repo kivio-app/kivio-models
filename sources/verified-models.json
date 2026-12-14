@@ -5147,5 +5147,559 @@
       "date": "2026-12-08",
       "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
     }
+  },
+  "gpt-6.3-astra": {
+    "displayName": "GPT-6.3 Astra",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-11",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    }
+  },
+  "openai/gpt-6.3-astra": {
+    "displayName": "GPT-6.3 Astra",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-11",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all"
+    }
+  },
+  "openai/gpt-6.3-astra:batch": {
+    "displayName": "GPT-6.3 Astra (Batch)",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": false,
+      "webSearch": false
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-11",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all"
+    }
+  },
+  "openai-codex/gpt-6.3-astra": {
+    "displayName": "GPT-6.3 Astra",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": false,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": {
+      "catalog": "Codex CLI",
+      "url": "https://github.com/openai/codex/blob/8b7448bd1489ccff187abb4d59a35809f9fd020d/codex-rs/models-manager/models.json",
+      "provider": "openai-codex"
+    },
+    "releaseDate": "2026-12-11",
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://github.com/openai/codex/blob/8b7448bd1489ccff187abb4d59a35809f9fd020d/codex-rs/models-manager/models.json"
+    },
+    "maxContextWindow": 872000,
+    "thinkingOff": false
+  },
+  "gpt-6.3-astra-healthcare": {
+    "displayName": "GPT-6.3 Astra Healthcare",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-11",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://developers.openai.com/api/docs/models"
+    }
+  },
+  "openai/gpt-6.3-astra-healthcare": {
+    "displayName": "GPT-6.3 Astra Healthcare",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-11",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://developers.openai.com/api/docs/models"
+    }
+  },
+  "muse-ember-1.1": {
+    "displayName": "Muse Ember 1.1",
+    "contextWindow": 1048576,
+    "maxOutput": 524288,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "releaseDate": "2026-12-08",
+    "source": {
+      "catalog": "models.dev",
+      "url": "https://models.dev/api.json",
+      "provider": "meta"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://models.dev/api.json"
+    },
+    "reasoningEfforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "meta/muse-ember-1.1": {
+    "displayName": "Muse Ember 1.1",
+    "contextWindow": 1048576,
+    "maxOutput": 524288,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "releaseDate": "2026-12-08",
+    "source": {
+      "catalog": "models.dev",
+      "url": "https://models.dev/api.json",
+      "provider": "meta"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://models.dev/api.json"
+    },
+    "reasoningEfforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "meta/muse-ember-1.1:free": {
+    "displayName": "Muse Ember 1.1 (Free)",
+    "contextWindow": 1048576,
+    "maxOutput": 524288,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "releaseDate": "2026-12-08",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all"
+    },
+    "reasoningEfforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "gemini-nano-banana-3": {
+    "displayName": "Nano Banana 3",
+    "contextWindow": 131072,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": true,
+      "structuredOutput": false,
+      "imageGeneration": true,
+      "webSearch": true
+    },
+    "modelType": "image_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text",
+        "image"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-08",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+      "provider": "google"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3"
+    },
+    "maxOutput": 65536
+  },
+  "flux-3.1-video": {
+    "displayName": "FLUX 3.1 Video",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "videoGeneration": true
+    },
+    "modelType": "video_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-09",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_video_overview",
+      "provider": "bfl"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_video_overview"
+    }
+  },
+  "google/gemini-nano-banana-3": {
+    "displayName": "Nano Banana 3",
+    "contextWindow": 131072,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": false,
+      "imageGeneration": true,
+      "webSearch": true
+    },
+    "modelType": "image_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text",
+        "image"
+      ]
+    },
+    "reasoningEfforts": [
+      "minimal",
+      "high"
+    ],
+    "releaseDate": "2026-12-08",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all"
+    },
+    "maxOutput": 65536,
+    "thinkingOff": true
+  },
+  "black-forest-labs/flux-3-1-video": {
+    "displayName": "FLUX 3.1 Video",
+    "contextWindow": 0,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": true,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "videoGeneration": true
+    },
+    "modelType": "video_generation",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-12-09",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-14",
+      "url": "https://openrouter.ai/api/v1/models?output_modalities=all"
+    }
   }
 }
