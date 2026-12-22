@@ -33,7 +33,9 @@ Kivio 发版流程会先固定模型库提交 SHA，再把同一份经过校验�
 
 ## 收录来源与批量维护
 
-当前 `2026-12-14.1` 快照收录 3,054 个模型 ID。新增 GPT-6.3 Astra、Muse Ember 1.1、Nano Banana 3 和 FLUX 3.1 Video 共 13 个模型及渠道 ID，详见 [12 月 14 日更新记录](REFRESH-2026-12-14.md)。
+当前 `2026-12-22.1` 快照收录 3,093 个模型 ID。新增 Claude Opus 5.6、Claude Sonnet 5.6、Gemini Helium、Lyria 4、GPT-6.2 Cyber、Mistral 5 Flash / Nano、MiniMax-M4-Highspeed、DeepSeek V4.1 Flash 1214、Muse Glimmer 1.5 / Image 2 / Video 2、INTELLECT-4、Seedance 2.6 等 39 个模型及渠道 ID，详见 [12 月 22 日更新记录](REFRESH-2026-12-22.md)。
+
+`2026-12-14.1` 快照收录 3,054 个模型 ID。新增 GPT-6.3 Astra、Muse Ember 1.1、Nano Banana 3 和 FLUX 3.1 Video 共 13 个模型及渠道 ID，详见 [12 月 14 日更新记录](REFRESH-2026-12-14.md)。
 
 `2026-12-08.1` 快照收录 3,041 个模型 ID。本次新增 24 个模型和渠道 ID，包括 Qwen4-35B-A3B、MiniMax M4、Gemini 4 Live、FLUX 3.1 Image 和 HappyWan。渠道参数、报价和核验范围见 [12 月 8 日更新记录](REFRESH-2026-12-08.md)。
 
